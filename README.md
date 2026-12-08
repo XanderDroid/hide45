@@ -39,8 +39,6 @@ Run one frequency instance, replacing `greedy` with `linear` or `solver` as need
 
 Inputs must be sorted by non-increasing frequency. Each run appends metrics to the method-specific CSV and writes `.sol`, `.sol.bin`, and `.sol.bin.gz` files in the current directory. These output files use the instance basename and are overwritten on subsequent runs of that instance, including runs with another method.
 
-## Archival version and license
-
-Zenodo DOI of the submission release: **to be added after archiving**. Cite that release's version DOI when referring to the code and data used in the paper.
+## License
 
 The source code, frequency files, and experimental results are released under the [MIT License](LICENSE). External dependencies retain their own licenses; CPLEX is not included.
