@@ -1,6 +1,6 @@
 # Hide45 optimization experiments
 
-Code and data accompanying **An Analysis of Optimization Methods for Hide45**, by Marco Botta, Davide Cavagnino, and Alessandro Druetto, prepared for submission to *Information Processing Letters*.
+Code and data accompanying **An Analysis of Optimization Methods for Hide45**, by Marco Botta, Davide Cavagnino, and Alessandro Druetto, prepared for submission to *Array*.
 
 ## Contents
 
